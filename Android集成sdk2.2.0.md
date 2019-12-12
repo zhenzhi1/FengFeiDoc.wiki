@@ -4,10 +4,7 @@
 
 1、进入 https://vipads.com.cn/home/index 注册凤飞开发者账号。
 
-2、打开https://vipads.com.cn/setting/sdkDownload 下载最新SDK，如图。
-
-![](http://atwiki.staff.ifeng.com/server/../Public/Uploads/2019-12-10/5def363c98dd7.png)
-
+2、打开https://vipads.com.cn/setting/sdkDownload 下载最新SDK。
 ------------
 
 
@@ -17,8 +14,10 @@
 ------------
 
 
-1、sdk文件目录如图
-![](http://atwiki.staff.ifeng.com/server/../Public/Uploads/2019-12-10/5def0fd7a2dce.png)
+1、sdk文件目录
+/Demo
+/Doc
+/libs
 
 2、复制/libs下内容到工程/libs下，其中包括穿山甲(字节跳动)、百青藤(百度)、优量汇(腾讯广点通)、MobVista、SigMob、凤飞sdk，**如果已经集成其中的某些广告平台，需要去掉重复sdk，请保留一个尽量新的版本**。配置build.gradle如下。
 
@@ -147,9 +146,12 @@ android:exported="false">
     android:resource="@xml/ff_file_paths" />
 </provider>
 ```
-4、在Demo/app/src/main/res找到xml下文件复制到工程，如图
-
-![](http://atwiki.staff.ifeng.com/server/../Public/Uploads/2019-12-10/5def3826c52ea.png)
+4、在Demo/app/src/main/res找到xml下文件复制到工程，如下
+xml/bd_file_paths.xml
+xml/bu_file_paths.xml
+xml/ff_file_paths.xml
+xml/mtg_provider_paths.xml
+xml/sigmob_provider_paths.xml
 
 5、在AndroidManifest里声明的Application子类中进行初始化
 
