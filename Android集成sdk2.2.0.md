@@ -1,6 +1,5 @@
 ### -下载SDK
 
-------------
 
 1、进入 https://vipads.com.cn/home/index 注册凤飞开发者账号。
 
