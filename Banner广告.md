@@ -11,7 +11,7 @@
 ------------
 
 #### -回调处理
-    	new FFBannerListener() {
+    	 new FFBannerListener() {
             @Override
             public void onAdClicked() {
     
@@ -54,4 +54,4 @@
         protected void onDestroy() {
             super.onDestroy();
             bannerManager.destroy();
-		}
+	}
