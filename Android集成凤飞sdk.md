@@ -167,7 +167,54 @@ public class MyApplication extends Application {
     }
 }
 ```
+6混淆配置
+```
+#凤飞
+-keep public class * extends android.support.v4.**
+-keep interface android.support.v4.** { *; }
+-keep class android.support.v4.** { *; }
+-keep class com.fengfei.ffadsdk.AdViews.** { *; }
+-keep class com.fengfei.ffadsdk.Common.Constants.** { *; }
+-keep class com.fengfei.ffadsdk.Common.Util.** { *; }
+-keep class com.fengfei.ffadsdk.Common.Downloader.** { *; }
+-keep class com.fengfei.ffadsdk.FFAdInitConfig { *; }
+-keepclassmembers class com.fengfei.ffadsdk.FFAdInitConfig {
+    public <fields>;
+    public <methods>;
+}
 
+#mobvista
+-keepattributes Signature
+-keepattributes *Annotation*
+-keep class com.mintegral.** {*; }
+-keep interface com.mintegral.** {*; }
+-dontwarn com.mintegral.**
+-keep class **.R$* { public static final int mintegral*; }
+-keep class com.alphab.** {*; }
+-keep interface com.alphab.** {*; }
+
+# WindAdsigmob
+-keep class sun.misc.Unsafe { *; }
+-dontwarn com.sigmob.**
+-keep class com.sigmob.**.**{*;}
+
+#穿山甲
+-keep class com.bytedance.sdk.openadsdk.** { *; }
+-keep public interface com.bytedance.sdk.openadsdk.downloadnew.** {*;}
+
+#百度
+-keepclassmembers class * extends android.app.Activity {
+ public void *(android.view.View);
+}
+-keepclassmembers enum * {
+ public static **[] values();
+ public static ** valueOf(java.lang.String);
+}
+-keep class com.baidu.mobads.** { *; }
+-keep class com.baidu.mobad.** { *; }
+
+#广点通（当前版本广点通aar已经集成了混淆配置）
+```
 
 
 
