@@ -150,6 +150,7 @@ android:exported="false">
 xml/bd_file_paths.xml
 xml/bu_file_paths.xml
 xml/ff_file_paths.xml
+xml/gdt_file_path.xml
 xml/mtg_provider_paths.xml
 xml/sigmob_provider_paths.xml
 ```
