@@ -168,7 +168,7 @@ public class MyApplication extends Application {
     }
 }
 ```
-6混淆配置
+6、混淆配置
 ```
 #凤飞
 -keep public class * extends android.support.v4.**
