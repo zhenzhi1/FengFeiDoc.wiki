@@ -204,7 +204,7 @@ public class MyApplication extends Application {
 #穿山甲
 -keep class com.bytedance.sdk.openadsdk.** { *; }
 -keep public interface com.bytedance.sdk.openadsdk.downloadnew.** {*;}
-
+-keep class com.pgl.sys.ces.* {*;}
 #百度
 -keepclassmembers class * extends android.app.Activity {
  public void *(android.view.View);
